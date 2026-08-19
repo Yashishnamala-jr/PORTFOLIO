@@ -1,0 +1,5356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Namala Yashish Rathan | Game Developer Portfolio</title>
+
+<meta name="description"
+content="Professional Game Developer Portfolio of Namala Yashish Rathan, showcasing programming skills, projects, education and game development interests.">
+
+<meta property="og:title"
+content="Namala Yashish Rathan | Game Developer Portfolio">
+
+<meta property="og:description"
+content="B.Tech Information Technology student building a foundation in programming and game development.">
+
+<meta property="og:type" content="website">
+
+<link rel="icon"
+href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2303070a'/%3E%3Cpath d='M28 68 L28 32 L50 54 L72 32 L72 68' stroke='%2300ffc8' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+:root{
+  --bg:#03070a;
+  --bg2:#071015;
+  --card:rgba(255,255,255,.045);
+  --card2:rgba(255,255,255,.075);
+
+  --line:rgba(255,255,255,.10);
+  --line2:rgba(0,255,200,.25);
+
+  --primary:#00ffc8;
+  --secondary:#00b7ff;
+  --accent:#a3ff12;
+
+  --danger:#ff3b70;
+
+  --text:#ffffff;
+  --text1:#d5d8dc;
+  --text2:#9299a3;
+
+  --gradient:linear-gradient(
+    135deg,
+    #00d9a5,
+    #00a8ff
+  );
+
+  --gradient2:linear-gradient(
+    135deg,
+    #00b7ff,
+    #a3ff12
+  );
+
+  --radius:16px;
+
+  --display:'Space Grotesk',Inter,sans-serif;
+  --body:'Inter',sans-serif;
+
+  --max:1180px;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{
+    scroll-behavior:auto;
+  }
+
+  *{
+    animation-duration:.001ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.001ms!important;
+  }
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+
+  font-family:var(--body);
+  line-height:1.6;
+
+  overflow-x:hidden;
+
+  -webkit-font-smoothing:antialiased;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button{
+  font-family:inherit;
+  cursor:pointer;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+ul{
+  list-style:none;
+}
+
+.wrap{
+  max-width:var(--max);
+  margin:auto;
+  padding:0 32px;
+}
+
+section{
+  position:relative;
+  padding:130px 0;
+}
+
+@media(max-width:768px){
+  section{
+    padding:88px 0;
+  }
+
+  .wrap{
+    padding:0 22px;
+  }
+}
+
+h1,
+h2,
+h3,
+h4{
+  font-family:var(--display);
+  font-weight:600;
+  color:var(--text);
+}
+
+.section-title{
+  font-size:clamp(28px,4vw,42px);
+  margin-bottom:16px;
+}
+
+.section-sub{
+  color:var(--text2);
+  max-width:600px;
+  font-size:16px;
+  margin-bottom:56px;
+}
+
+.eyebrow{
+  font-size:11px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+
+  margin-bottom:18px;
+
+  font-weight:600;
+}
+
+.eyebrow::before{
+  content:"";
+  width:22px;
+  height:1px;
+  background:var(--accent);
+}
+
+
+/* =========================================================
+   GAMING BACKGROUND
+========================================================= */
+
+.backdrop{
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  overflow:hidden;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(0,255,170,.16),
+      transparent 25%
+    ),
+
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(0,180,255,.15),
+      transparent 28%
+    ),
+
+    radial-gradient(
+      circle at 50% 80%,
+      rgba(120,0,255,.12),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      circle at 50% 50%,
+      #10151b 0%,
+      #080b10 45%,
+      #030507 100%
+    );
+
+  animation:
+    gamingBackground 12s ease-in-out infinite alternate;
+}
+
+@keyframes gamingBackground{
+
+  0%{
+    filter:hue-rotate(0deg);
+    transform:scale(1);
+  }
+
+  50%{
+    filter:hue-rotate(8deg);
+    transform:scale(1.03);
+  }
+
+  100%{
+    filter:hue-rotate(-8deg);
+    transform:scale(1);
+  }
+}
+
+
+/* FUTURISTIC GRID */
+
+.grid-overlay{
+  position:fixed;
+  inset:0;
+
+  z-index:-1;
+  pointer-events:none;
+
+  background-image:
+
+    linear-gradient(
+      rgba(0,255,190,.045) 1px,
+      transparent 1px
+    ),
+
+    linear-gradient(
+      90deg,
+      rgba(0,210,255,.045) 1px,
+      transparent 1px
+    );
+
+  background-size:55px 55px;
+
+  mask-image:
+    radial-gradient(
+      ellipse 90% 75% at 50% 40%,
+      black 20%,
+      transparent 90%
+    );
+
+  animation:gridMove 20s linear infinite;
+}
+
+@keyframes gridMove{
+
+  from{
+    background-position:0 0;
+  }
+
+  to{
+    background-position:55px 55px;
+  }
+}
+
+
+/* PARTICLES */
+
+#particles{
+  position:fixed;
+  inset:0;
+
+  z-index:-1;
+  pointer-events:none;
+
+  overflow:hidden;
+}
+
+.particle{
+  position:absolute;
+
+  border-radius:50%;
+
+  background:var(--primary);
+
+  opacity:.65;
+
+  box-shadow:
+    0 0 6px var(--primary),
+    0 0 14px rgba(0,255,200,.6);
+
+  animation:
+    gamingParticle linear infinite;
+}
+
+@keyframes gamingParticle{
+
+  0%{
+    transform:
+      translateY(110vh)
+      translateX(0)
+      scale(.4);
+
+    opacity:0;
+  }
+
+  10%{
+    opacity:.7;
+  }
+
+  50%{
+    transform:
+      translateY(40vh)
+      translateX(30px)
+      scale(1);
+  }
+
+  90%{
+    opacity:.7;
+  }
+
+  100%{
+    transform:
+      translateY(-120vh)
+      translateX(-40px)
+      scale:.2;
+
+    opacity:0;
+  }
+}
+
+
+/* SCANLINES */
+
+body::before{
+  content:"";
+
+  position:fixed;
+  inset:0;
+
+  pointer-events:none;
+
+  z-index:50;
+
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,.018) 0px,
+      rgba(255,255,255,.018) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+
+  opacity:.35;
+}
+
+
+/* VIGNETTE */
+
+body::after{
+  content:"";
+
+  position:fixed;
+  inset:0;
+
+  pointer-events:none;
+
+  z-index:49;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 45%,
+      rgba(0,0,0,.55) 100%
+    );
+}
+
+
+/* =========================================================
+   SCROLL PROGRESS
+========================================================= */
+
+.scroll-progress{
+  position:fixed;
+  top:0;
+  left:0;
+
+  height:3px;
+
+  background:var(--gradient);
+
+  z-index:200;
+
+  width:0%;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.nav{
+  position:fixed;
+
+  top:3px;
+  left:0;
+  right:0;
+
+  z-index:100;
+
+  padding:20px 0;
+
+  border-bottom:1px solid transparent;
+
+  transition:
+    background .3s ease,
+    border-color .3s ease,
+    padding .3s ease;
+}
+
+.nav.scrolled{
+
+  background:rgba(3,7,10,.78);
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border-bottom:
+    1px solid rgba(0,255,190,.16);
+
+  padding:14px 0;
+
+  box-shadow:
+    0 8px 30px rgba(0,0,0,.35);
+}
+
+.nav-inner{
+  max-width:var(--max);
+
+  margin:auto;
+
+  padding:0 32px;
+
+  display:flex;
+
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-family:var(--display);
+
+  font-weight:700;
+
+  font-size:16px;
+
+  letter-spacing:.06em;
+}
+
+.logo span{
+  color:var(--primary);
+
+  text-shadow:
+    0 0 10px rgba(0,255,200,.5);
+}
+
+.nav-links{
+  display:flex;
+
+  gap:27px;
+}
+
+.nav-links a{
+  position:relative;
+
+  color:var(--text2);
+
+  font-size:12px;
+
+  font-weight:500;
+
+  padding:4px 0;
+
+  transition:color .2s;
+}
+
+.nav-links a::after{
+  content:"";
+
+  position:absolute;
+
+  bottom:0;
+  left:0;
+
+  width:0;
+  height:1px;
+
+  background:var(--gradient2);
+
+  transition:width .25s ease;
+}
+
+.nav-links a:hover{
+  color:#fff;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-cta{
+  border:
+    1px solid rgba(0,255,200,.25);
+
+  border-radius:8px;
+
+  padding:9px 18px;
+
+  font-size:13px;
+
+  color:#fff;
+
+  transition:.25s;
+}
+
+.nav-cta:hover{
+  border-color:var(--primary);
+
+  box-shadow:
+    0 0 18px rgba(0,255,200,.25);
+}
+
+.hamburger{
+  display:none;
+
+  flex-direction:column;
+
+  gap:5px;
+
+  background:none;
+
+  border:none;
+
+  padding:6px;
+}
+
+.hamburger span{
+  width:22px;
+  height:2px;
+
+  background:#fff;
+
+  border-radius:2px;
+}
+
+.mobile-menu{
+  display:none;
+
+  position:fixed;
+
+  inset:0;
+
+  z-index:99;
+
+  background:
+    rgba(3,7,10,.98);
+
+  flex-direction:column;
+
+  align-items:center;
+  justify-content:center;
+
+  gap:26px;
+}
+
+.mobile-menu.open{
+  display:flex;
+}
+
+.mobile-menu a{
+  font-family:var(--display);
+
+  font-size:22px;
+
+  color:#fff;
+}
+
+.mobile-close{
+  position:absolute;
+
+  top:24px;
+  right:28px;
+
+  background:none;
+  border:none;
+
+  color:#fff;
+
+  font-size:28px;
+}
+
+@media(max-width:1050px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .nav-cta{
+    display:none;
+  }
+
+  .hamburger{
+    display:flex;
+  }
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+  min-height:100vh;
+
+  display:flex;
+  align-items:center;
+
+  padding-top:120px;
+  padding-bottom:60px;
+}
+
+.hero-grid{
+  display:grid;
+
+  grid-template-columns:1.05fr .95fr;
+
+  gap:60px;
+
+  align-items:center;
+}
+
+.kicker{
+  font-size:12px;
+
+  letter-spacing:.22em;
+
+  color:var(--secondary);
+
+  text-transform:uppercase;
+
+  margin-bottom:22px;
+
+  display:block;
+
+  font-weight:600;
+}
+
+.hero-name{
+  font-size:clamp(38px,6vw,64px);
+
+  line-height:1.05;
+
+  font-weight:700;
+
+  background:
+    linear-gradient(
+      120deg,
+      #fff 20%,
+      #baffec 55%,
+      #7cf3ff 100%
+    );
+
+  -webkit-background-clip:text;
+  background-clip:text;
+
+  color:transparent;
+
+  margin-bottom:10px;
+}
+
+.hero-role{
+  font-size:clamp(20px,2.6vw,28px);
+
+  font-weight:600;
+
+  margin-bottom:22px;
+
+  font-family:var(--display);
+}
+
+.hero-role .accent{
+  background:var(--gradient);
+
+  -webkit-background-clip:text;
+  background-clip:text;
+
+  color:transparent;
+}
+
+.hero-lede{
+  color:var(--text1);
+
+  font-size:17px;
+
+  max-width:520px;
+
+  margin-bottom:16px;
+}
+
+.hero-intro{
+  color:var(--text2);
+
+  font-size:15px;
+
+  max-width:540px;
+
+  margin-bottom:34px;
+}
+
+.hero-actions{
+  display:flex;
+
+  gap:16px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:38px;
+}
+
+.btn{
+  font-size:14px;
+
+  font-weight:600;
+
+  padding:14px 26px;
+
+  border-radius:10px;
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:8px;
+
+  transition:.25s;
+
+  border:1px solid transparent;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+.btn-primary{
+
+  background:var(--gradient);
+
+  color:#fff;
+
+  box-shadow:
+    0 0 20px rgba(0,255,190,.18);
+}
+
+.btn-primary::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:-100%;
+
+  width:100%;
+  height:100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255,255,255,.25),
+      transparent
+    );
+
+  transition:left .5s ease;
+}
+
+.btn-primary:hover::before{
+  left:100%;
+}
+
+.btn-primary:hover{
+
+  box-shadow:
+    0 0 25px rgba(0,255,190,.4),
+    0 8px 35px rgba(0,180,255,.25);
+
+  transform:translateY(-3px);
+}
+
+.btn-ghost{
+
+  border:
+    1px solid rgba(255,255,255,.2);
+
+  color:#fff;
+
+  background:rgba(255,255,255,.02);
+}
+
+.btn-ghost:hover{
+
+  border-color:var(--primary);
+
+  background:
+    rgba(0,255,200,.05);
+
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 0 20px rgba(0,255,200,.12);
+}
+
+.hero-contact-row{
+
+  display:flex;
+
+  gap:22px;
+
+  flex-wrap:wrap;
+
+  font-size:13px;
+
+  color:var(--text2);
+}
+
+.hero-contact-row span{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:8px;
+}
+
+.hero-contact-row svg{
+  color:var(--secondary);
+}
+
+
+/* =========================================================
+   HERO HUD
+========================================================= */
+
+.hero-visual{
+  position:relative;
+
+  height:460px;
+}
+
+.hv-frame{
+
+  position:absolute;
+
+  inset:0;
+
+  border-radius:20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0,255,200,.07),
+      rgba(0,100,255,.04),
+      rgba(120,0,255,.06)
+    );
+
+  border:
+    1px solid rgba(0,255,200,.25);
+
+  overflow:hidden;
+
+  box-shadow:
+    0 0 30px rgba(0,255,200,.08),
+    0 30px 80px rgba(0,0,0,.65),
+    inset 0 0 80px rgba(0,255,200,.04);
+
+  backdrop-filter:blur(8px);
+}
+
+.hv-frame::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:15px;
+
+  border:
+    1px solid rgba(0,255,200,.08);
+
+  border-radius:15px;
+}
+
+.hv-scan{
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,.025) 0px,
+      rgba(255,255,255,.025) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+
+  pointer-events:none;
+}
+
+.hv-core{
+
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:
+    translate(-50%,-50%);
+
+  width:170px;
+  height:170px;
+
+  border-radius:50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(0,255,190,.55) 0%,
+      rgba(0,255,190,.20) 25%,
+      rgba(0,180,255,.08) 50%,
+      transparent 72%
+    );
+
+  filter:blur(4px);
+
+  box-shadow:
+    0 0 35px rgba(0,255,190,.4),
+    0 0 80px rgba(0,180,255,.2);
+
+  animation:pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse{
+
+  0%,100%{
+    opacity:.5;
+
+    transform:
+      translate(-50%,-50%)
+      scale(1);
+  }
+
+  50%{
+    opacity:1;
+
+    transform:
+      translate(-50%,-50%)
+      scale(1.15);
+  }
+}
+
+.hv-ring{
+
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  border:1px solid rgba(0,255,200,.35);
+
+  border-radius:50%;
+
+  transform:
+    translate(-50%,-50%);
+
+  animation:spin linear infinite;
+}
+
+.hv-ring.r1{
+  width:220px;
+  height:220px;
+
+  animation-duration:20s;
+}
+
+.hv-ring.r2{
+
+  width:290px;
+  height:290px;
+
+  border-color:
+    rgba(0,180,255,.28);
+
+  animation-duration:30s;
+
+  animation-direction:reverse;
+}
+
+.hv-ring.r3{
+
+  width:360px;
+  height:360px;
+
+  border-color:
+    rgba(163,255,18,.18);
+
+  animation-duration:42s;
+}
+
+@keyframes spin{
+  to{
+    transform:
+      translate(-50%,-50%)
+      rotate(360deg);
+  }
+}
+
+.hv-glyph{
+
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:
+    translate(-50%,-50%);
+
+  opacity:.95;
+
+  filter:
+    drop-shadow(
+      0 0 10px rgba(0,255,200,.5)
+    );
+}
+
+.hv-tag{
+
+  position:absolute;
+
+  font-size:11px;
+
+  letter-spacing:.08em;
+
+  padding:7px 13px;
+
+  border-radius:8px;
+
+  border:
+    1px solid rgba(0,255,200,.2);
+
+  background:
+    rgba(3,7,10,.72);
+
+  backdrop-filter:blur(8px);
+
+  color:#fff;
+
+  font-weight:600;
+
+  animation:float 6s ease-in-out infinite;
+
+  box-shadow:
+    0 0 15px rgba(0,255,200,.06);
+}
+
+.hv-tag:nth-child(odd){
+  animation-delay:.6s;
+}
+
+.hv-tag.t1{
+  top:10%;
+  left:4%;
+
+  color:var(--secondary);
+}
+
+.hv-tag.t2{
+  top:6%;
+  right:8%;
+
+  color:var(--primary);
+}
+
+.hv-tag.t3{
+  bottom:16%;
+  left:2%;
+
+  color:var(--accent);
+}
+
+.hv-tag.t4{
+  bottom:8%;
+  right:6%;
+
+  color:var(--secondary);
+}
+
+@keyframes float{
+
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-10px);
+  }
+}
+
+@media(max-width:960px){
+
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:56px;
+  }
+
+  .hero{
+    padding-top:110px;
+  }
+
+  .hero-visual{
+    height:340px;
+  }
+}
+
+@media(max-width:500px){
+
+  .hero-name{
+    font-size:38px;
+  }
+
+  .hero-visual{
+    height:300px;
+  }
+
+  .hv-ring.r3{
+    width:260px;
+    height:260px;
+  }
+
+  .hv-ring.r2{
+    width:210px;
+    height:210px;
+  }
+
+  .hv-ring.r1{
+    width:165px;
+    height:165px;
+  }
+}
+
+
+/* =========================================================
+   SCROLL CUE
+========================================================= */
+
+.scroll-cue{
+
+  position:absolute;
+
+  bottom:28px;
+  left:50%;
+
+  transform:translateX(-50%);
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  gap:8px;
+
+  color:var(--text2);
+
+  font-size:11px;
+
+  letter-spacing:.14em;
+
+  text-transform:uppercase;
+}
+
+.scroll-cue .line{
+
+  width:1px;
+  height:30px;
+
+  background:
+    linear-gradient(
+      var(--accent),
+      transparent
+    );
+
+  animation:
+    scrolldown 2s ease-in-out infinite;
+}
+
+@keyframes scrolldown{
+
+  0%{
+    opacity:0;
+    transform:scaleY(.3);
+  }
+
+  50%{
+    opacity:1;
+    transform:scaleY(1);
+  }
+
+  100%{
+    opacity:0;
+    transform:scaleY(.3);
+  }
+}
+
+@media(max-width:768px){
+  .scroll-cue{
+    display:none;
+  }
+}
+
+
+/* =========================================================
+   REVEAL
+========================================================= */
+
+.reveal{
+
+  opacity:0;
+
+  transform:translateY(28px);
+
+  transition:
+    opacity .7s ease,
+    transform .7s ease;
+}
+
+.reveal.in{
+
+  opacity:1;
+
+  transform:translateY(0);
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid{
+
+  display:grid;
+
+  grid-template-columns:1.3fr .9fr;
+
+  gap:56px;
+
+  align-items:start;
+}
+
+.about-text p{
+
+  color:var(--text1);
+
+  margin-bottom:18px;
+
+  font-size:16px;
+
+  max-width:560px;
+}
+
+.about-text strong{
+  color:#fff;
+}
+
+.pill-row{
+
+  display:flex;
+
+  gap:10px;
+
+  flex-wrap:wrap;
+
+  margin-top:26px;
+}
+
+.pill{
+
+  font-size:12px;
+
+  padding:7px 14px;
+
+  border-radius:20px;
+
+  border:
+    1px solid var(--line);
+
+  color:var(--text1);
+
+  background:
+    rgba(0,255,200,.02);
+}
+
+.profile-card{
+
+  border-radius:var(--radius);
+
+  border:
+    1px solid rgba(0,255,200,.14);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0,255,200,.05),
+      rgba(255,255,255,.025)
+    );
+
+  padding:32px;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+.profile-card::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:-40%;
+  right:-40%;
+
+  width:70%;
+  height:70%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(0,255,190,.22),
+      transparent 70%
+    );
+}
+
+.profile-avatar-ring{
+
+  width:78px;
+  height:78px;
+
+  border-radius:50%;
+
+  padding:3px;
+
+  background:var(--gradient);
+
+  margin-bottom:20px;
+
+  box-shadow:
+    0 0 25px rgba(0,255,200,.2);
+}
+
+.profile-avatar{
+
+  width:100%;
+  height:100%;
+
+  border-radius:50%;
+
+  background:var(--bg2);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  font-family:var(--display);
+
+  font-weight:700;
+
+  font-size:24px;
+}
+
+.profile-card h3{
+  font-size:20px;
+  margin-bottom:4px;
+}
+
+.profile-role{
+
+  color:var(--accent);
+
+  font-size:13px;
+
+  margin-bottom:20px;
+
+  font-weight:600;
+}
+
+.profile-meta{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+}
+
+.profile-meta-row{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  font-size:13px;
+
+  border-top:
+    1px solid var(--line);
+
+  padding-top:12px;
+}
+
+.profile-meta-row span:first-child{
+  color:var(--text2);
+}
+
+.profile-meta-row span:last-child{
+
+  color:#fff;
+
+  font-weight:500;
+
+  text-align:right;
+}
+
+@media(max-width:900px){
+  .about-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   SKILLS
+========================================================= */
+
+.skills-cat{
+  margin-bottom:44px;
+}
+
+.skills-cat-label{
+
+  font-size:12px;
+
+  letter-spacing:.14em;
+
+  color:var(--text2);
+
+  text-transform:uppercase;
+
+  margin-bottom:18px;
+
+  display:block;
+
+  font-weight:600;
+}
+
+.skills-grid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fill,minmax(200px,1fr));
+
+  gap:16px;
+}
+
+.skill-card{
+
+  border:
+    1px solid rgba(0,255,200,.10);
+
+  border-radius:14px;
+
+  padding:22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0,255,200,.045),
+      rgba(255,255,255,.025)
+    );
+
+  transition:.25s;
+
+  position:relative;
+}
+
+.skill-card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:
+    rgba(0,255,200,.4);
+
+  box-shadow:
+    0 0 25px rgba(0,255,200,.10),
+    0 12px 30px rgba(0,0,0,.4);
+}
+
+.skill-icon{
+
+  width:38px;
+  height:38px;
+
+  border-radius:10px;
+
+  background:
+    rgba(0,180,255,.12);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  margin-bottom:14px;
+
+  color:var(--secondary);
+
+  box-shadow:
+    0 0 15px rgba(0,180,255,.08);
+}
+
+.skill-card h4{
+
+  font-size:15px;
+
+  margin-bottom:6px;
+}
+
+.skill-card p{
+
+  font-size:12.5px;
+
+  color:var(--text2);
+}
+
+.interest-card .skill-icon{
+
+  background:
+    rgba(0,255,190,.12);
+
+  color:#9dffb0;
+}
+
+.interest-note{
+
+  color:var(--text2);
+
+  font-size:13px;
+
+  margin-top:8px;
+
+  font-style:italic;
+}
+
+
+/* =========================================================
+   JOURNEY
+========================================================= */
+
+.journey-wrap{
+
+  display:grid;
+
+  grid-template-columns:.85fr 1.15fr;
+
+  gap:60px;
+
+  align-items:center;
+}
+
+.journey-text p{
+
+  color:var(--text1);
+
+  margin-bottom:18px;
+
+  max-width:480px;
+}
+
+.journey-path{
+
+  position:relative;
+
+  padding-left:6px;
+}
+
+.jp-line{
+
+  position:absolute;
+
+  left:23px;
+
+  top:14px;
+  bottom:14px;
+
+  width:2px;
+
+  background:
+    linear-gradient(
+      var(--secondary),
+      var(--primary) 50%,
+      var(--accent)
+    );
+
+  opacity:.4;
+}
+
+.jp-node{
+
+  display:flex;
+
+  gap:22px;
+
+  align-items:flex-start;
+
+  position:relative;
+
+  padding-bottom:44px;
+}
+
+.jp-node:last-child{
+  padding-bottom:0;
+}
+
+.jp-dot{
+
+  width:48px;
+  height:48px;
+
+  min-width:48px;
+
+  border-radius:50%;
+
+  background:var(--bg2);
+
+  border:
+    2px solid rgba(255,255,255,.2);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  font-family:var(--display);
+
+  font-weight:700;
+
+  font-size:13px;
+
+  color:var(--text2);
+
+  position:relative;
+
+  z-index:1;
+}
+
+.jp-node.active .jp-dot{
+
+  border-color:var(--secondary);
+
+  color:var(--secondary);
+
+  box-shadow:
+    0 0 22px rgba(0,180,255,.45);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(0,180,255,.16),
+      var(--bg2)
+    );
+}
+
+.jp-node.future .jp-dot{
+
+  border-style:dashed;
+
+  color:var(--text2);
+
+  opacity:.6;
+}
+
+.jp-body h4{
+
+  font-size:16px;
+
+  margin-bottom:4px;
+
+  margin-top:10px;
+}
+
+.jp-body p{
+
+  font-size:13px;
+
+  color:var(--text2);
+}
+
+.jp-node.active .jp-body h4{
+  color:var(--secondary);
+}
+
+@media(max-width:900px){
+
+  .journey-wrap{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   PROJECTS
+========================================================= */
+
+.filter-row{
+
+  display:flex;
+
+  gap:10px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:40px;
+}
+
+.filter-btn{
+
+  font-size:13px;
+
+  padding:9px 18px;
+
+  border-radius:20px;
+
+  border:
+    1px solid var(--line);
+
+  color:var(--text1);
+
+  background:transparent;
+
+  transition:.2s;
+}
+
+.filter-btn.active{
+
+  background:var(--gradient);
+
+  color:#fff;
+
+  border-color:transparent;
+
+  font-weight:600;
+
+  box-shadow:
+    0 0 18px rgba(0,255,190,.15);
+}
+
+.filter-btn:not(.active):hover{
+
+  border-color:var(--primary);
+
+  color:#fff;
+}
+
+.projects-grid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+  gap:28px;
+}
+
+.project-card{
+
+  border:
+    1px solid rgba(0,255,190,.12);
+
+  border-radius:var(--radius);
+
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0,255,190,.045),
+      rgba(255,255,255,.025),
+      rgba(0,100,255,.035)
+    );
+
+  transition:.3s;
+
+  display:flex;
+
+  flex-direction:column;
+
+  position:relative;
+}
+
+.project-card::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:-100%;
+
+  width:100%;
+  height:1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #00ffc8,
+      transparent
+    );
+
+  transition:left .6s ease;
+}
+
+.project-card:hover::before{
+  left:100%;
+}
+
+.project-card:hover{
+
+  transform:translateY(-8px);
+
+  border-color:
+    rgba(0,255,190,.45);
+
+  box-shadow:
+    0 0 25px rgba(0,255,190,.10),
+    0 20px 50px rgba(0,0,0,.55);
+}
+
+.project-visual{
+
+  height:170px;
+
+  position:relative;
+
+  overflow:hidden;
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+}
+
+.pv-marketplace{
+
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(0,255,190,.18),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #071d1b,
+      #071015,
+      #05070b
+    );
+}
+
+.pv-blood{
+
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(255,30,90,.18),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #210912,
+      #10070d,
+      #05070b
+    );
+}
+
+.pv-comingsoon{
+
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(0,180,255,.20),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #071525,
+      #071016,
+      #05070b
+    );
+}
+
+.project-visual::after{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background-image:
+
+    linear-gradient(
+      rgba(255,255,255,.05) 1px,
+      transparent 1px
+    ),
+
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.05) 1px,
+      transparent 1px
+    );
+
+  background-size:22px 22px;
+}
+
+.pv-icon{
+
+  color:rgba(255,255,255,.9);
+
+  position:relative;
+
+  z-index:1;
+
+  filter:
+    drop-shadow(
+      0 0 12px rgba(0,255,200,.35)
+    );
+}
+
+.status-badge{
+
+  position:absolute;
+
+  top:14px;
+  right:14px;
+
+  font-size:10px;
+
+  letter-spacing:.08em;
+
+  padding:6px 11px;
+
+  border-radius:6px;
+
+  z-index:2;
+
+  font-weight:700;
+}
+
+.status-concept{
+
+  background:
+    rgba(163,255,18,.14);
+
+  color:var(--accent);
+
+  border:
+    1px solid rgba(163,255,18,.35);
+}
+
+.status-soon{
+
+  background:
+    rgba(0,255,190,.12);
+
+  color:#9dffb0;
+
+  border:
+    1px solid rgba(0,255,190,.35);
+}
+
+.project-body{
+
+  padding:24px;
+
+  flex:1;
+
+  display:flex;
+
+  flex-direction:column;
+}
+
+.project-body h3{
+
+  font-size:18px;
+
+  margin-bottom:10px;
+}
+
+.project-body p{
+
+  font-size:14px;
+
+  color:var(--text2);
+
+  margin-bottom:18px;
+
+  flex:1;
+}
+
+.tech-row{
+
+  display:flex;
+
+  gap:8px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:20px;
+}
+
+.tech-tag{
+
+  font-size:11px;
+
+  padding:4px 10px;
+
+  border-radius:6px;
+
+  background:
+    rgba(0,180,255,.1);
+
+  color:var(--secondary);
+
+  border:
+    1px solid rgba(0,180,255,.25);
+}
+
+.project-actions{
+
+  display:flex;
+
+  gap:10px;
+}
+
+.mini-btn{
+
+  font-size:12.5px;
+
+  padding:9px 16px;
+
+  border-radius:8px;
+
+  border:
+    1px solid var(--line2);
+
+  color:#fff;
+
+  background:transparent;
+
+  display:flex;
+
+  justify-content:center;
+
+  width:100%;
+}
+
+.mini-btn.disabled{
+
+  opacity:.45;
+
+  pointer-events:none;
+}
+
+@media(max-width:500px){
+
+  .projects-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   EXPERIENCE / EDUCATION
+========================================================= */
+
+.timeline{
+
+  position:relative;
+
+  max-width:640px;
+}
+
+.tl-line{
+
+  position:absolute;
+
+  left:19px;
+
+  top:8px;
+  bottom:8px;
+
+  width:2px;
+
+  background:
+    linear-gradient(
+      var(--secondary),
+      var(--primary)
+    );
+
+  opacity:.35;
+}
+
+.tl-item{
+
+  position:relative;
+
+  padding-left:60px;
+
+  padding-bottom:48px;
+}
+
+.tl-item:last-child{
+  padding-bottom:0;
+}
+
+.tl-dot{
+
+  position:absolute;
+
+  left:8px;
+  top:2px;
+
+  width:24px;
+  height:24px;
+
+  border-radius:50%;
+
+  background:var(--bg2);
+
+  border:
+    2px solid var(--secondary);
+
+  box-shadow:
+    0 0 16px rgba(0,180,255,.55);
+}
+
+.tl-dot::after{
+
+  content:"";
+
+  position:absolute;
+
+  inset:6px;
+
+  border-radius:50%;
+
+  background:var(--secondary);
+}
+
+.tl-item h4{
+
+  font-size:17px;
+
+  margin-bottom:4px;
+}
+
+.tl-org{
+
+  color:var(--text1);
+
+  font-size:14px;
+
+  margin-bottom:6px;
+}
+
+.tl-stat{
+
+  display:inline-flex;
+
+  gap:8px;
+
+  font-size:13px;
+
+  color:var(--text2);
+}
+
+.tl-stat b{
+  color:var(--accent);
+}
+
+
+/* =========================================================
+   CERTIFICATIONS
+========================================================= */
+
+.cert-grid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fill,minmax(300px,1fr));
+
+  gap:22px;
+}
+
+.cert-card{
+
+  border:
+    1px solid rgba(0,255,190,.10);
+
+  border-radius:14px;
+
+  padding:26px;
+
+  background:
+    rgba(0,255,190,.025);
+
+  display:flex;
+
+  gap:18px;
+
+  align-items:flex-start;
+
+  transition:.25s;
+}
+
+.cert-card:hover{
+
+  border-color:
+    rgba(0,255,190,.4);
+
+  transform:translateY(-4px);
+
+  box-shadow:
+    0 14px 30px rgba(0,255,190,.10);
+}
+
+.cert-icon{
+
+  width:44px;
+  height:44px;
+
+  min-width:44px;
+
+  border-radius:12px;
+
+  background:
+    rgba(0,255,190,.12);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  color:#9dffb0;
+}
+
+.cert-card h4{
+
+  font-size:15.5px;
+
+  margin-bottom:4px;
+}
+
+.cert-org{
+
+  font-size:13px;
+
+  color:var(--text2);
+}
+
+
+/* =========================================================
+   RESUME
+========================================================= */
+
+.resume-panel{
+
+  border:
+    1px solid rgba(0,255,190,.16);
+
+  border-radius:var(--radius);
+
+  padding:48px;
+
+  text-align:center;
+
+  position:relative;
+
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0,255,190,.06),
+      rgba(255,255,255,.025)
+    );
+
+  box-shadow:
+    inset 0 0 50px rgba(0,255,190,.03);
+}
+
+.resume-panel::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    radial-gradient(
+      ellipse 500px 200px at 50% 0%,
+      rgba(0,255,190,.18),
+      transparent 70%
+    );
+}
+
+.resume-panel h3{
+
+  font-size:24px;
+
+  margin-bottom:12px;
+
+  position:relative;
+}
+
+.resume-panel p{
+
+  color:var(--text1);
+
+  max-width:480px;
+
+  margin:0 auto 30px;
+
+  position:relative;
+}
+
+.resume-actions{
+
+  display:flex;
+
+  gap:16px;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+
+  position:relative;
+}
+
+
+/* =========================================================
+   WHY GAME DEV
+========================================================= */
+
+.why-grid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(4,1fr);
+
+  gap:20px;
+}
+
+.why-card{
+
+  border:
+    1px solid rgba(0,255,190,.10);
+
+  border-radius:14px;
+
+  padding:26px;
+
+  background:
+    rgba(0,255,190,.025);
+
+  transition:.3s;
+}
+
+.why-card:hover{
+
+  border-color:
+    rgba(0,255,190,.4);
+
+  transform:translateY(-5px);
+
+  box-shadow:
+    0 14px 30px rgba(0,255,190,.10);
+}
+
+.why-num{
+
+  font-size:11px;
+
+  color:var(--text2);
+
+  letter-spacing:.1em;
+
+  margin-bottom:14px;
+
+  font-weight:600;
+}
+
+.why-card h4{
+
+  font-size:17px;
+
+  margin-bottom:8px;
+
+  background:var(--gradient);
+
+  -webkit-background-clip:text;
+
+  background-clip:text;
+
+  color:transparent;
+}
+
+.why-card p{
+
+  font-size:13.5px;
+
+  color:var(--text2);
+}
+
+.why-statement{
+
+  font-family:var(--display);
+
+  font-size:
+    clamp(20px,2.6vw,28px);
+
+  font-weight:500;
+
+  max-width:780px;
+
+  color:#fff;
+
+  margin-bottom:50px;
+
+  line-height:1.4;
+}
+
+@media(max-width:900px){
+
+  .why-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:520px){
+
+  .why-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-grid{
+
+  display:grid;
+
+  grid-template-columns:.9fr 1.1fr;
+
+  gap:60px;
+}
+
+.contact-info-item{
+
+  display:flex;
+
+  gap:16px;
+
+  align-items:center;
+
+  margin-bottom:22px;
+}
+
+.contact-icon{
+
+  width:42px;
+  height:42px;
+
+  min-width:42px;
+
+  border-radius:11px;
+
+  border:
+    1px solid var(--line);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  color:var(--secondary);
+}
+
+.contact-info-item span{
+
+  font-size:14px;
+
+  color:var(--text1);
+}
+
+.contact-info-item strong{
+
+  display:block;
+
+  font-size:12px;
+
+  color:var(--text2);
+
+  font-weight:500;
+
+  margin-bottom:2px;
+}
+
+.contact-note{
+
+  font-size:12.5px;
+
+  color:var(--text2);
+
+  margin-top:6px;
+
+  font-style:italic;
+}
+
+.form-field{
+  margin-bottom:18px;
+}
+
+.form-field label{
+
+  display:block;
+
+  font-size:12.5px;
+
+  color:var(--text2);
+
+  margin-bottom:8px;
+}
+
+.form-field input,
+.form-field textarea{
+
+  width:100%;
+
+  background:
+    rgba(255,255,255,.035);
+
+  border:
+    1px solid var(--line);
+
+  border-radius:10px;
+
+  padding:13px 15px;
+
+  color:#fff;
+
+  font-family:inherit;
+
+  font-size:14px;
+
+  transition:.2s;
+}
+
+.form-field input:focus,
+.form-field textarea:focus{
+
+  outline:none;
+
+  border-color:var(--secondary);
+
+  box-shadow:
+    0 0 0 3px rgba(0,180,255,.15);
+}
+
+.form-field textarea{
+
+  resize:vertical;
+
+  min-height:120px;
+}
+
+.form-error{
+
+  color:#ff8787;
+
+  font-size:12px;
+
+  margin-top:6px;
+
+  display:none;
+}
+
+.form-field.invalid input,
+.form-field.invalid textarea{
+
+  border-color:#ff8787;
+}
+
+.form-field.invalid .form-error{
+  display:block;
+}
+
+.submit-row{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:16px;
+
+  flex-wrap:wrap;
+}
+
+.form-success{
+
+  display:none;
+
+  align-items:center;
+
+  gap:10px;
+
+  color:var(--accent);
+
+  font-size:14px;
+}
+
+.form-success.show{
+  display:flex;
+
+  animation:fadein .4s ease;
+}
+
+@keyframes fadein{
+
+  from{
+    opacity:0;
+    transform:translateY(6px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:900px){
+
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+
+  border-top:
+    1px solid rgba(0,255,190,.10);
+
+  padding:48px 0;
+
+  background:
+    rgba(0,0,0,.15);
+}
+
+.footer-inner{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  flex-wrap:wrap;
+
+  gap:20px;
+}
+
+.footer-brand h4{
+
+  font-size:16px;
+
+  margin-bottom:4px;
+}
+
+.footer-brand span{
+
+  font-size:12.5px;
+
+  color:var(--text2);
+}
+
+.footer-socials{
+
+  display:flex;
+
+  gap:14px;
+}
+
+.social-icon{
+
+  width:40px;
+  height:40px;
+
+  border-radius:10px;
+
+  border:
+    1px solid var(--line);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  color:var(--text2);
+
+  transition:.2s;
+}
+
+.social-icon:hover{
+
+  color:var(--accent);
+
+  border-color:var(--accent);
+
+  box-shadow:
+    0 0 16px rgba(163,255,18,.25);
+
+  transform:translateY(-2px);
+}
+
+.footer-bottom{
+
+  margin-top:34px;
+
+  padding-top:24px;
+
+  border-top:
+    1px solid var(--line);
+
+  text-align:center;
+
+  color:var(--text2);
+
+  font-size:12.5px;
+}
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+.back-to-top{
+
+  position:fixed;
+
+  bottom:26px;
+  right:26px;
+
+  width:46px;
+  height:46px;
+
+  border-radius:50%;
+
+  background:var(--gradient);
+
+  display:flex;
+
+  align-items:center;
+  justify-content:center;
+
+  color:#fff;
+
+  box-shadow:
+    0 8px 24px rgba(0,255,190,.3);
+
+  opacity:0;
+
+  pointer-events:none;
+
+  transition:.3s;
+
+  z-index:90;
+
+  border:none;
+}
+
+.back-to-top.show{
+
+  opacity:1;
+
+  pointer-events:auto;
+}
+
+.back-to-top:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 0 25px rgba(0,255,190,.4);
+}
+
+
+/* =========================================================
+   CUSTOM CURSOR
+========================================================= */
+
+.cursor-dot{
+
+  position:fixed;
+
+  width:8px;
+  height:8px;
+
+  border-radius:50%;
+
+  background:var(--accent);
+
+  pointer-events:none;
+
+  z-index:9999;
+
+  transform:translate(-50%,-50%);
+
+  box-shadow:
+    0 0 10px var(--accent);
+
+  display:none;
+}
+
+@media(hover:hover) and (pointer:fine){
+
+  .cursor-dot{
+    display:block;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:768px){
+
+  .hero-contact-row{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .resume-panel{
+    padding:32px 20px;
+  }
+
+  .profile-meta-row{
+    gap:20px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- BACKGROUND -->
+
+<div class="backdrop"></div>
+
+<div class="grid-overlay"></div>
+
+<div id="particles"></div>
+
+<div class="cursor-dot" id="cursorDot"></div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav class="nav" id="nav">
+
+  <div class="nav-inner">
+
+    <a href="#home" class="logo">
+      YASHISH<span>.R</span>
+    </a>
+
+    <div class="nav-links">
+
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#gamedev">Game Dev</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+
+    </div>
+
+    <a href="#contact" class="nav-cta">
+      Let's Talk
+    </a>
+
+    <button
+      class="hamburger"
+      id="hamburgerBtn"
+      aria-label="Open menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+  </div>
+
+</nav>
+
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+  <button
+    class="mobile-close"
+    id="mobileClose"
+    aria-label="Close menu">
+
+    &times;
+
+  </button>
+
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#gamedev">Game Dev</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+
+</div>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<header class="hero" id="home">
+
+  <div class="wrap hero-grid">
+
+    <div>
+
+      <span class="kicker">
+        CODE · CREATE · PLAY
+      </span>
+
+      <h1 class="hero-name">
+        Namala Yashish Rathan
+      </h1>
+
+      <div class="hero-role">
+        Aspiring
+        <span class="accent">
+          Game Developer
+        </span>
+      </div>
+
+      <p class="hero-lede">
+
+        I create immersive gameplay experiences
+        through programming, creativity,
+        and game design.
+
+      </p>
+
+      <p class="hero-intro">
+
+        A third-year B.Tech Information Technology
+        student with a strong foundation in C, Java,
+        HTML, CSS, SQL and JDBC. Interested in game
+        development and software engineering, with
+        hands-on experience building academic
+        projects and participating in technical events.
+
+      </p>
+
+      <div class="hero-actions">
+
+        <a
+          href="#projects"
+          class="btn btn-primary">
+
+          View Projects
+
+        </a>
+
+        <a
+          href="yashish-resume.pdf"
+          download
+          class="btn btn-ghost">
+
+          Download Resume
+
+        </a>
+
+      </div>
+
+      <div class="hero-contact-row">
+
+        <span>
+
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8">
+
+            <rect
+              x="3"
+              y="5"
+              width="18"
+              height="14"
+              rx="2"/>
+
+            <path d="m3 7 9 6 9-6"/>
+
+          </svg>
+
+          yashishnamala802@gmail.com
+
+        </span>
+
+        <span>
+
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8">
+
+            <path
+              d="M22 16.9v3a2 2 0 0 1-2.2 2
+              19.8 19.8 0 0 1-8.6-3
+              19.5 19.5 0 0 1-6-6
+              19.8 19.8 0 0 1-3-8.7
+              A2 2 0 0 1 4.1 2h3
+              a2 2 0 0 1 2 1.7
+              c.1.9.3 1.8.6 2.7
+              a2 2 0 0 1-.4 2.1L8.1 9.7
+              a16 16 0 0 0 6 6
+              l1.2-1.2
+              a2 2 0 0 1 2.1-.4
+              c.9.3 1.8.5 2.7.6
+              a2 2 0 0 1 1.9 2.2Z"/>
+
+          </svg>
+
+          7659844999
+
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <!-- GAMING HUD -->
+
+    <div
+      class="hero-visual"
+      aria-hidden="true">
+
+      <div class="hv-frame">
+
+        <div class="hv-scan"></div>
+
+        <div class="hv-ring r3"></div>
+
+        <div class="hv-ring r2"></div>
+
+        <div class="hv-ring r1"></div>
+
+        <div class="hv-core"></div>
+
+        <div class="hv-glyph">
+
+          <svg
+            width="72"
+            height="72"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="url(#gg)"
+            stroke-width="1.4">
+
+            <defs>
+
+              <linearGradient
+                id="gg"
+                x1="0"
+                y1="0"
+                x2="1"
+                y2="1">
+
+                <stop
+                  offset="0"
+                  stop-color="#00ffc8"/>
+
+                <stop
+                  offset="1"
+                  stop-color="#a3ff12"/>
+
+              </linearGradient>
+
+            </defs>
+
+            <rect
+              x="3"
+              y="8"
+              width="18"
+              height="10"
+              rx="4"/>
+
+            <path d="M8 13h.01M6 11v4"/>
+
+            <circle
+              cx="16"
+              cy="11.5"
+              r="1"/>
+
+            <circle
+              cx="18"
+              cy="13.5"
+              r="1"/>
+
+          </svg>
+
+        </div>
+
+        <span class="hv-tag t1">
+          GAME DEV
+        </span>
+
+        <span class="hv-tag t2">
+          JAVA
+        </span>
+
+        <span class="hv-tag t3">
+          C
+        </span>
+
+        <span class="hv-tag t4">
+          GAMEPLAY
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="scroll-cue">
+
+    <span>Scroll</span>
+
+    <span class="line"></span>
+
+  </div>
+
+</header>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section id="about">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Who I Am
+      </span>
+
+      <h2 class="section-title">
+        About the Developer
+      </h2>
+
+    </div>
+
+
+    <div class="about-grid">
+
+      <div class="about-text reveal">
+
+        <p>
+
+          I'm
+          <strong>
+            Namala Yashish Rathan
+          </strong>,
+          a third-year B.Tech Information Technology
+          student at Andhra Loyola Institute of
+          Engineering and Technology (ALIET),
+          Vijayawada, with a strong foundation in
+          C, Java, HTML, CSS, SQL and JDBC.
+
+        </p>
+
+        <p>
+
+          I'm interested in game development and
+          software engineering, with hands-on
+          experience building academic projects
+          and participating in technical events.
+
+          My objective is to begin a career in game
+          development where I can use my programming
+          fundamentals, creativity and problem-solving
+          skills to contribute to engaging software
+          and interactive experiences while
+          continuously developing my technical expertise.
+
+        </p>
+
+        <div class="pill-row">
+
+          <span class="pill">
+            Programming Fundamentals
+          </span>
+
+          <span class="pill">
+            Problem Solving
+          </span>
+
+          <span class="pill">
+            Web Development
+          </span>
+
+          <span class="pill">
+            Database Knowledge
+          </span>
+
+          <span class="pill">
+            Continuous Learning
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="profile-card reveal">
+
+        <div class="profile-avatar-ring">
+
+          <div class="profile-avatar">
+            YR
+          </div>
+
+        </div>
+
+        <h3>
+          Namala Yashish Rathan
+        </h3>
+
+        <div class="profile-role">
+          Aspiring Game Developer
+        </div>
+
+        <div class="profile-meta">
+
+          <div class="profile-meta-row">
+
+            <span>Status</span>
+
+            <span>B.Tech Student</span>
+
+          </div>
+
+          <div class="profile-meta-row">
+
+            <span>College</span>
+
+            <span>ALIET, Vijayawada</span>
+
+          </div>
+
+          <div class="profile-meta-row">
+
+            <span>Graduation</span>
+
+            <span>Expected 2028</span>
+
+          </div>
+
+          <div class="profile-meta-row">
+
+            <span>Focus</span>
+
+            <span>Game Development</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     SKILLS
+========================================================= -->
+
+<section id="skills">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Capabilities
+      </span>
+
+      <h2 class="section-title">
+        My Development Arsenal
+      </h2>
+
+      <p class="section-sub">
+
+        A grounded set of skills I'm actively
+        building plus the areas I'm working toward.
+
+      </p>
+
+    </div>
+
+
+    <!-- PROGRAMMING -->
+
+    <div class="skills-cat reveal">
+
+      <span class="skills-cat-label">
+        Programming
+      </span>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+
+            </svg>
+
+          </div>
+
+          <h4>C</h4>
+
+          <p>
+            Core procedural programming
+            and logic building.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <path d="M12 2 2 7l10 5 10-5-10-5Z"/>
+              <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+
+            </svg>
+
+          </div>
+
+          <h4>Java</h4>
+
+          <p>
+            Object-oriented programming
+            and application logic.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- WEB -->
+
+    <div class="skills-cat reveal">
+
+      <span class="skills-cat-label">
+        Web Technologies
+      </span>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <path d="M4 3h16l-1.5 17L12 22l-6.5-2L4 3Z"/>
+
+              <path d="M8 8h8l-.4 4.5H9"/>
+
+            </svg>
+
+          </div>
+
+          <h4>HTML</h4>
+
+          <p>
+            Semantic structure for
+            accessible interfaces.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <path d="M4 3h16l-1.5 17L12 22l-6.5-2L4 3Z"/>
+
+              <path d="M16 8H8l.3 3.5h6.9L15 16l-3 1-3-1-.2-2"/>
+
+            </svg>
+
+          </div>
+
+          <h4>CSS</h4>
+
+          <p>
+            Styling, layout and
+            responsive design.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- DATABASE -->
+
+    <div class="skills-cat reveal">
+
+      <span class="skills-cat-label">
+        Database
+      </span>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <ellipse
+                cx="12"
+                cy="5"
+                rx="8"
+                ry="3"/>
+
+              <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+
+            </svg>
+
+          </div>
+
+          <h4>SQL</h4>
+
+          <p>
+            Relational data modeling
+            and querying.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card">
+
+          <div class="skill-icon">
+
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8">
+
+              <rect
+                x="3"
+                y="4"
+                width="18"
+                height="16"
+                rx="2"/>
+
+              <path d="M7 9h10M7 13h6"/>
+
+            </svg>
+
+          </div>
+
+          <h4>JDBC</h4>
+
+          <p>
+            Connecting Java applications
+            to databases.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- GAME DEVELOPMENT -->
+
+    <div class="skills-cat reveal">
+
+      <span class="skills-cat-label">
+        Game Development Interests
+      </span>
+
+      <div class="skills-grid">
+
+        <div class="skill-card interest-card">
+
+          <div class="skill-icon">
+            🎮
+          </div>
+
+          <h4>Game Programming</h4>
+
+          <p>
+            Applying core logic
+            to interactive systems.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card interest-card">
+
+          <div class="skill-icon">
+            ⚙️
+          </div>
+
+          <h4>Gameplay Systems</h4>
+
+          <p>
+            Exploring how rules
+            and feedback loops work.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card interest-card">
+
+          <div class="skill-icon">
+            ✦
+          </div>
+
+          <h4>Game Mechanics</h4>
+
+          <p>
+            Studying how mechanics
+            shape player behaviour.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card interest-card">
+
+          <div class="skill-icon">
+            ⚡
+          </div>
+
+          <h4>Interactive Experiences</h4>
+
+          <p>
+            Designing moments that
+            respond to the player.
+          </p>
+
+        </div>
+
+
+        <div class="skill-card interest-card">
+
+          <div class="skill-icon">
+            🧠
+          </div>
+
+          <h4>Problem Solving</h4>
+
+          <p>
+            Breaking down complex
+            systems into logic.
+          </p>
+
+        </div>
+
+      </div>
+
+      <p class="interest-note">
+
+        These are active learning goals,
+        not claimed expertise.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     GAME DEV JOURNEY
+========================================================= -->
+
+<section id="gamedev">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        The Path Ahead
+      </span>
+
+      <h2 class="section-title">
+        Game Development Journey
+      </h2>
+
+    </div>
+
+
+    <div class="journey-wrap">
+
+      <div class="journey-text reveal">
+
+        <p>
+
+          I'm currently building my foundation
+          in programming and exploring how those
+          skills can be applied to game development.
+
+        </p>
+
+        <p>
+
+          My goal is to progress from programming
+          fundamentals into gameplay programming,
+          game mechanics, interactive systems,
+          and eventually complete game projects.
+
+        </p>
+
+      </div>
+
+
+      <div class="journey-path reveal">
+
+        <div class="jp-line"></div>
+
+
+        <div class="jp-node active">
+
+          <div class="jp-dot">
+            01
+          </div>
+
+          <div class="jp-body">
+
+            <h4>
+              Programming
+            </h4>
+
+            <p>
+              C & Java fundamentals,
+              logic and syntax.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="jp-node active">
+
+          <div class="jp-dot">
+            02
+          </div>
+
+          <div class="jp-body">
+
+            <h4>
+              Game Logic
+            </h4>
+
+            <p>
+              Translating programming
+              concepts into game-state thinking.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="jp-node future">
+
+          <div class="jp-dot">
+            03
+          </div>
+
+          <div class="jp-body">
+
+            <h4>
+              Game Mechanics
+            </h4>
+
+            <p>
+              Designing rules that create
+              meaningful player choices.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="jp-node future">
+
+          <div class="jp-dot">
+            04
+          </div>
+
+          <div class="jp-body">
+
+            <h4>
+              Gameplay Systems
+            </h4>
+
+            <p>
+              Combining mechanics into
+              cohesive systems.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="jp-node future">
+
+          <div class="jp-dot">
+            05
+          </div>
+
+          <div class="jp-body">
+
+            <h4>
+              Complete Game Projects
+            </h4>
+
+            <p>
+              Shipping full playable
+              experiences end to end.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     PROJECTS
+========================================================= -->
+
+<section id="projects">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Portfolio
+      </span>
+
+      <h2 class="section-title">
+        Featured Projects
+      </h2>
+
+      <p class="section-sub">
+
+        Academic project concepts completed
+        so far and what's coming next.
+
+      </p>
+
+    </div>
+
+
+    <div class="filter-row reveal">
+
+      <button
+        class="filter-btn active"
+        data-filter="all">
+
+        All
+
+      </button>
+
+      <button
+        class="filter-btn"
+        data-filter="web">
+
+        Web Development
+
+      </button>
+
+      <button
+        class="filter-btn"
+        data-filter="game">
+
+        Game Development
+
+      </button>
+
+    </div>
+
+
+    <div
+      class="projects-grid"
+      id="projectsGrid">
+
+
+      <!-- PROJECT 1 -->
+
+      <div
+        class="project-card reveal"
+        data-cat="web">
+
+        <div class="project-visual pv-marketplace">
+
+          <span class="status-badge status-concept">
+            CONCEPT
+          </span>
+
+          <div
+            class="pv-icon"
+            style="font-size:55px">
+
+            ♻
+
+          </div>
+
+        </div>
+
+        <div class="project-body">
+
+          <h3>
+            Local Waste Exchange Marketplace
+          </h3>
+
+          <p>
+
+            A web-based marketplace concept
+            designed to connect users for
+            exchanging recyclable and reusable
+            waste materials.
+
+          </p>
+
+          <div class="tech-row">
+
+            <span class="tech-tag">
+              HTML
+            </span>
+
+            <span class="tech-tag">
+              CSS
+            </span>
+
+            <span class="tech-tag">
+              SQL
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PROJECT 2 -->
+
+      <div
+        class="project-card reveal"
+        data-cat="web">
+
+        <div class="project-visual pv-blood">
+
+          <span class="status-badge status-concept">
+            CONCEPT
+          </span>
+
+          <div
+            class="pv-icon"
+            style="font-size:52px">
+
+            ♥
+            
+          </div>
+
+        </div>
+
+        <div class="project-body">
+
+          <h3>
+            Blood Responsive Network
+          </h3>
+
+          <p>
+
+            A blood-donation focused application
+            concept intended to improve coordination
+            between donors and people in need.
+
+          </p>
+
+          <div class="tech-row">
+
+            <span class="tech-tag">
+              Java
+            </span>
+
+            <span class="tech-tag">
+              SQL
+            </span>
+
+            <span class="tech-tag">
+              JDBC
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- PROJECT 3 -->
+
+      <div
+        class="project-card reveal"
+        data-cat="game">
+
+        <div class="project-visual pv-comingsoon">
+
+          <span class="status-badge status-soon">
+            COMING SOON
+          </span>
+
+          <div
+            class="pv-icon"
+            style="font-size:52px">
+
+            🎮
+
+          </div>
+
+        </div>
+
+        <div class="project-body">
+
+          <h3>
+            Game Development Project
+          </h3>
+
+          <p>
+
+            An upcoming game-development
+            project focused on gameplay mechanics,
+            interactive systems and engaging
+            player experiences.
+
+          </p>
+
+          <div class="tech-row">
+
+            <span class="tech-tag">
+              Planned
+            </span>
+
+          </div>
+
+          <div class="project-actions">
+
+            <button
+              class="mini-btn disabled">
+
+              Coming Soon
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     EXPERIENCE
+========================================================= -->
+
+<section id="experience">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Involvement
+      </span>
+
+      <h2 class="section-title">
+        Experience
+      </h2>
+
+      <p class="section-sub">
+
+        Technical events and hands-on
+        participation alongside coursework.
+
+      </p>
+
+    </div>
+
+
+    <div class="timeline reveal">
+
+      <div class="tl-line"></div>
+
+      <div class="tl-item">
+
+        <div class="tl-dot"></div>
+
+        <h4>
+          A-Hacks — Participant
+        </h4>
+
+        <div class="tl-org">
+
+          Andhra Loyola Institute
+          of Engineering and Technology (ALIET)
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     EDUCATION
+========================================================= -->
+
+<section id="education">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Academics
+      </span>
+
+      <h2 class="section-title">
+        Education
+      </h2>
+
+    </div>
+
+
+    <div class="timeline reveal">
+
+      <div class="tl-line"></div>
+
+
+      <div class="tl-item">
+
+        <div class="tl-dot"></div>
+
+        <h4>
+          B.Tech — Information Technology
+        </h4>
+
+        <div class="tl-org">
+
+          Andhra Loyola Institute of
+          Engineering and Technology (ALIET),
+          Vijayawada · Expected 2028
+
+        </div>
+
+        <div class="tl-stat">
+
+          CGPA
+
+          <b>
+            7.5 / 10
+          </b>
+
+        </div>
+
+      </div>
+
+
+      <div class="tl-item">
+
+        <div class="tl-dot"></div>
+
+        <h4>
+          Intermediate
+        </h4>
+
+        <div class="tl-stat">
+
+          Score
+
+          <b>
+            63%
+          </b>
+
+        </div>
+
+      </div>
+
+
+      <div class="tl-item">
+
+        <div class="tl-dot"></div>
+
+        <h4>
+          10th Standard
+        </h4>
+
+        <div class="tl-stat">
+
+          Score
+
+          <b>
+            79%
+          </b>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     ACHIEVEMENTS
+========================================================= -->
+
+<section id="achievements">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Credentials
+      </span>
+
+      <h2 class="section-title">
+        Achievements & Certifications
+      </h2>
+
+    </div>
+
+
+    <div class="cert-grid reveal">
+
+
+      <div class="cert-card">
+
+        <div class="cert-icon">
+          🛡
+        </div>
+
+        <div>
+
+          <h4>
+            Level 1 Cybersecurity
+          </h4>
+
+          <div class="cert-org">
+            Supraja Technologies
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="cert-card">
+
+        <div class="cert-icon">
+          🏆
+        </div>
+
+        <div>
+
+          <h4>
+            A-Hacks
+          </h4>
+
+          <div class="cert-org">
+            ALIET — Participation
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESUME
+========================================================= -->
+
+<section id="resume">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Full Details
+      </span>
+
+      <h2 class="section-title">
+        My Resume
+      </h2>
+
+    </div>
+
+
+    <div class="resume-panel reveal">
+
+      <h3>
+        Explore the Full Picture
+      </h3>
+
+      <p>
+
+        Academic background, technical skills,
+        projects, certifications and career
+        interests all in one document.
+
+      </p>
+
+      <div class="resume-actions">
+
+        <a
+          href="yashish-resume.pdf"
+          target="_blank"
+          class="btn btn-ghost">
+
+          View Resume
+
+        </a>
+
+        <a
+          href="yashish-resume.pdf"
+          download
+          class="btn btn-primary">
+
+          Download Resume
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     WHY GAME DEVELOPMENT
+========================================================= -->
+
+<section id="why">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Motivation
+      </span>
+
+      <h2 class="section-title">
+        Why Game Development?
+      </h2>
+
+      <p class="why-statement">
+
+        Games are more than entertainment —
+        they are interactive systems where
+        programming, creativity, storytelling,
+        design and technology meet.
+
+      </p>
+
+    </div>
+
+
+    <div class="why-grid reveal">
+
+
+      <div class="why-card">
+
+        <div class="why-num">
+          01
+        </div>
+
+        <h4>
+          Create
+        </h4>
+
+        <p>
+          Build worlds and experiences
+          from logic and imagination.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="why-num">
+          02
+        </div>
+
+        <h4>
+          Code
+        </h4>
+
+        <p>
+          Turn ideas into gameplay
+          systems one function at a time.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="why-num">
+          03
+        </div>
+
+        <h4>
+          Solve
+        </h4>
+
+        <p>
+          Design logic and overcome
+          technical challenges.
+        </p>
+
+      </div>
+
+
+      <div class="why-card">
+
+        <div class="why-num">
+          04
+        </div>
+
+        <h4>
+          Experience
+        </h4>
+
+        <p>
+          Create engaging and responsive
+          experiences players remember.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact">
+
+  <div class="wrap">
+
+    <div class="reveal">
+
+      <span class="eyebrow">
+        Get In Touch
+      </span>
+
+      <h2 class="section-title">
+        Let's Create Something Playable
+      </h2>
+
+      <p class="section-sub">
+
+        I'm always interested in learning,
+        collaborating, building projects,
+        and exploring new opportunities.
+
+      </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+      <div class="reveal">
+
+
+        <div class="contact-info-item">
+
+          <div class="contact-icon">
+            ✉
+          </div>
+
+          <span>
+
+            <strong>
+              Email
+            </strong>
+
+            yashishnamala802@gmail.com
+
+          </span>
+
+        </div>
+
+
+        <div class="contact-info-item">
+
+          <div class="contact-icon">
+            ☎
+          </div>
+
+          <span>
+
+            <strong>
+              Phone
+            </strong>
+
+            7659844999
+
+          </span>
+
+        </div>
+
+
+        <div class="contact-info-item">
+
+          <div class="contact-icon">
+            📍
+          </div>
+
+          <span>
+
+            <strong>
+              Location
+            </strong>
+
+            Vijayawada, Andhra Pradesh
+
+          </span>
+
+        </div>
+
+
+        <p class="contact-note">
+
+          GitHub and LinkedIn links can be
+          added once available.
+
+        </p>
+
+      </div>
+
+
+      <form
+        class="reveal"
+        id="contactForm"
+        novalidate>
+
+
+        <div
+          class="form-field"
+          id="fName">
+
+          <label for="cName">
+            Name
+          </label>
+
+          <input
+            type="text"
+            id="cName"
+            name="name"
+            placeholder="Your name">
+
+          <span class="form-error">
+            Please enter your name.
+          </span>
+
+        </div>
+
+
+        <div
+          class="form-field"
+          id="fEmail">
+
+          <label for="cEmail">
+            Email
+          </label>
+
+          <input
+            type="email"
+            id="cEmail"
+            name="email"
+            placeholder="you@example.com">
+
+          <span class="form-error">
+            Please enter a valid email.
+          </span>
+
+        </div>
+
+
+        <div
+          class="form-field"
+          id="fSubject">
+
+          <label for="cSubject">
+            Subject
+          </label>
+
+          <input
+            type="text"
+            id="cSubject"
+            name="subject"
+            placeholder="What's this about?">
+
+          <span class="form-error">
+            Please enter a subject.
+          </span>
+
+        </div>
+
+
+        <div
+          class="form-field"
+          id="fMessage">
+
+          <label for="cMessage">
+            Message
+          </label>
+
+          <textarea
+            id="cMessage"
+            name="message"
+            placeholder="Tell me about the opportunity or idea..."></textarea>
+
+          <span class="form-error">
+            Please enter a message.
+          </span>
+
+        </div>
+
+
+        <div class="submit-row">
+
+          <button
+            type="submit"
+            class="btn btn-primary">
+
+            Send Message
+
+          </button>
+
+          <span
+            class="form-success"
+            id="formSuccess">
+
+            ✓
+
+            Message ready — thank you!
+
+          </span>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+  <div class="wrap">
+
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+
+        <h4>
+          Namala Yashish Rathan
+        </h4>
+
+        <span>
+          Aspiring Game Developer
+        </span>
+
+      </div>
+
+
+      <div class="footer-socials">
+
+        <a
+          class="social-icon"
+          href="mailto:yashishnamala802@gmail.com"
+          aria-label="Email">
+
+          ✉
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+      © 2026 Namala Yashish Rathan.
+      Built with passion, code & creativity.
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button
+  class="back-to-top"
+  id="backToTop"
+  aria-label="Back to top">
+
+  ↑
+
+</button>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+
+/* =========================================================
+   NAV + SCROLL
+========================================================= */
+
+const nav =
+  document.getElementById("nav");
+
+const scrollProgress =
+  document.getElementById("scrollProgress");
+
+const backToTop =
+  document.getElementById("backToTop");
+
+
+window.addEventListener(
+  "scroll",
+  () => {
+
+    nav.classList.toggle(
+      "scrolled",
+      window.scrollY > 40
+    );
+
+
+    const h =
+      document.documentElement;
+
+
+    const pct =
+      h.scrollTop /
+      (h.scrollHeight - h.clientHeight) *
+      100;
+
+
+    scrollProgress.style.width =
+      pct + "%";
+
+
+    backToTop.classList.toggle(
+      "show",
+      window.scrollY > 600
+    );
+
+  },
+  {passive:true}
+);
+
+
+backToTop.addEventListener(
+  "click",
+  () => {
+
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    });
+
+  }
+);
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const hamburgerBtn =
+  document.getElementById(
+    "hamburgerBtn"
+  );
+
+const mobileMenu =
+  document.getElementById(
+    "mobileMenu"
+  );
+
+const mobileClose =
+  document.getElementById(
+    "mobileClose"
+  );
+
+
+hamburgerBtn.addEventListener(
+  "click",
+  () => {
+
+    mobileMenu.classList.add(
+      "open"
+    );
+
+  }
+);
+
+
+mobileClose.addEventListener(
+  "click",
+  () => {
+
+    mobileMenu.classList.remove(
+      "open"
+    );
+
+  }
+);
+
+
+mobileMenu
+  .querySelectorAll("a")
+  .forEach(a => {
+
+    a.addEventListener(
+      "click",
+      () => {
+
+        mobileMenu.classList.remove(
+          "open"
+        );
+
+      }
+    );
+
+  });
+
+
+/* =========================================================
+   REVEAL ANIMATION
+========================================================= */
+
+const revealEls =
+  document.querySelectorAll(
+    ".reveal"
+  );
+
+
+const io =
+  new IntersectionObserver(
+    entries => {
+
+      entries.forEach(
+        entry => {
+
+          if(
+            entry.isIntersecting
+          ){
+
+            entry.target.classList.add(
+              "in"
+            );
+
+            io.unobserve(
+              entry.target
+            );
+
+          }
+
+        }
+      );
+
+    },
+    {
+      threshold:.12
+    }
+  );
+
+
+revealEls.forEach(
+  element => io.observe(element)
+);
+
+
+/* =========================================================
+   GAMING PARTICLES
+========================================================= */
+
+const particlesRoot =
+  document.getElementById(
+    "particles"
+  );
+
+
+const reduceMotion =
+  window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+
+if(!reduceMotion){
+
+  const count =
+    window.innerWidth < 700
+      ? 16
+      : 35;
+
+
+  for(
+    let i=0;
+    i<count;
+    i++
+  ){
+
+    const p =
+      document.createElement(
+        "div"
+      );
+
+
+    p.className =
+      "particle";
+
+
+    const size =
+      Math.random() * 2.5 + 1;
+
+
+    p.style.width =
+      size + "px";
+
+
+    p.style.height =
+      size + "px";
+
+
+    p.style.left =
+      Math.random() * 100 + "vw";
+
+
+    p.style.top =
+      Math.random() * 100 + "vh";
+
+
+    p.style.animationDuration =
+      Math.random() * 14 + 12 + "s";
+
+
+    p.style.animationDelay =
+      Math.random() * 10 + "s";
+
+
+    if(Math.random() > .6){
+
+      p.style.background =
+        "#00b7ff";
+
+    }
+
+
+    if(Math.random() > .85){
+
+      p.style.background =
+        "#a3ff12";
+
+    }
+
+
+    particlesRoot.appendChild(p);
+
+  }
+
+}
+
+
+/* =========================================================
+   CUSTOM CURSOR
+========================================================= */
+
+const cursorDot =
+  document.getElementById(
+    "cursorDot"
+  );
+
+
+if(
+  window.matchMedia(
+    "(hover:hover) and (pointer:fine)"
+  ).matches
+){
+
+  window.addEventListener(
+    "mousemove",
+    e => {
+
+      cursorDot.style.left =
+        e.clientX + "px";
+
+      cursorDot.style.top =
+        e.clientY + "px";
+
+    }
+  );
+
+}
+
+
+/* =========================================================
+   PROJECT FILTER
+========================================================= */
+
+const filterBtns =
+  document.querySelectorAll(
+    ".filter-btn"
+  );
+
+
+const projectCards =
+  document.querySelectorAll(
+    ".project-card"
+  );
+
+
+filterBtns.forEach(
+  btn => {
+
+    btn.addEventListener(
+      "click",
+      () => {
+
+        filterBtns.forEach(
+          b =>
+            b.classList.remove(
+              "active"
+            )
+        );
+
+
+        btn.classList.add(
+          "active"
+        );
+
+
+        const filter =
+          btn.dataset.filter;
+
+
+        projectCards.forEach(
+          card => {
+
+            const match =
+              filter === "all" ||
+              card.dataset.cat ===
+              filter;
+
+
+            card.style.display =
+              match
+                ? "flex"
+                : "none";
+
+          }
+        );
+
+      }
+    );
+
+  }
+);
+
+
+/* =========================================================
+   CONTACT FORM
+========================================================= */
+
+const form =
+  document.getElementById(
+    "contactForm"
+  );
+
+
+const successMsg =
+  document.getElementById(
+    "formSuccess"
+  );
+
+
+form.addEventListener(
+  "submit",
+  e => {
+
+    e.preventDefault();
+
+
+    let valid = true;
+
+
+    const fields = [
+
+      {
+        id:"fName",
+        input:"cName",
+        check:
+          v =>
+            v.trim().length > 1
+      },
+
+      {
+        id:"fEmail",
+        input:"cEmail",
+        check:
+          v =>
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+              .test(v)
+      },
+
+      {
+        id:"fSubject",
+        input:"cSubject",
+        check:
+          v =>
+            v.trim().length > 1
+      },
+
+      {
+        id:"fMessage",
+        input:"cMessage",
+        check:
+          v =>
+            v.trim().length > 5
+      }
+
+    ];
+
+
+    fields.forEach(
+      field => {
+
+        const input =
+          document.getElementById(
+            field.input
+          );
+
+
+        const wrapper =
+          document.getElementById(
+            field.id
+          );
+
+
+        if(
+          !field.check(
+            input.value
+          )
+        ){
+
+          wrapper.classList.add(
+            "invalid"
+          );
+
+          valid = false;
+
+        }
+        else{
+
+          wrapper.classList.remove(
+            "invalid"
+          );
+
+        }
+
+      }
+    );
+
+
+    if(valid){
+
+      successMsg.classList.add(
+        "show"
+      );
+
+
+      form.reset();
+
+
+      setTimeout(
+        () => {
+
+          successMsg.classList.remove(
+            "show"
+          );
+
+        },
+        5000
+      );
+
+    }
+
+  }
+);
+
+</script>
+
+</body>
+</html>
